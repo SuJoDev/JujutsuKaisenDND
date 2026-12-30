@@ -1,9 +1,10 @@
-const version='1ac4720c9d56',base=new URL('./',self.location.href);
+const version='4206ea19a94b',base=new URL('./',self.location.href);
 const prefix='jjk5e:'+base.pathname+':',store=prefix+version;
-const resources=["index.html","style.css?v=1ac4720c9d56","app.js?v=1ac4720c9d56","data/catalog.json.gz?v=1ac4720c9d56","fonts/open-sans-2809606237a6.woff2","fonts/open-sans-9dbf8ed5c11e.woff2","fonts/open-sans-d8e4fe0452aa.woff2","fonts/open-sans-186836b74cea.woff2"];
+const resources=["index.html","style.css?v=4206ea19a94b","app.js?v=4206ea19a94b","data/catalog.json.gz?v=4206ea19a94b","fonts/open-sans-2809606237a6.woff2","fonts/open-sans-9dbf8ed5c11e.woff2","fonts/open-sans-d8e4fe0452aa.woff2","fonts/open-sans-186836b74cea.woff2"];
 self.addEventListener('install',event=>event.waitUntil((async()=>{
  const cache=await caches.open(store);
  await cache.addAll(resources.map(k=>new URL(k,base).href));
+ await self.skipWaiting();
 })()));
 self.addEventListener('activate',event=>event.waitUntil((async()=>{
  const names=await caches.keys();
