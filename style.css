@@ -401,3 +401,6 @@ article[data-page=extra10] .record .inside .sixStats td{min-width:auto}
 .checksample hr{border:0;border-top:1px solid var(--line);margin:.7em 0}
 #checkOutput .checkrow:has(.checksample) a span{display:none}
 .reviewNote{font-size:.92em;line-height:1.42}
+
+/* Связанные правила — не изменяют исходный текст. */
+.audit-inline{text-decoration:underline;text-underline-offset:.14em}.audit-related{display:inline;font-size:.86em;opacity:.9}.audit-related a{white-space:normal}
